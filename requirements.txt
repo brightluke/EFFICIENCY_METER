@@ -1,0 +1,5 @@
+streamlit
+pandas
+numpy
+plotly
+paho-mqtt # optional, only if you will connect real hardware via MQTT later
